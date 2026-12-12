@@ -2,6 +2,12 @@
 
 The service converts a public JPEG, PNG or BMP to a 256 by 256 greyscale JPEG at quality 60. Each request gets a separate temporary file, which the handler removes after sending the response.
 
+## Deployed service
+
+[Elastic Beanstalk endpoint](http://udagram-filter-dev.eba-sn3yfgeb.us-east-1.elasticbeanstalk.com/)
+
+[Filter the sample kitten](http://udagram-filter-dev.eba-sn3yfgeb.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_tabby_and_white_kitten_n01.jpg)
+
 ## Run locally
 
 Use Node.js 22 or later. From the project root, run `npm ci` and `npm run dev`. The server listens on `PORT`, defaulting to 8082.
