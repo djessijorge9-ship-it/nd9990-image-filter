@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+.elasticbeanstalk/
+*.log
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "name": "udagram-image-filter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An Express endpoint that converts a public image to a greyscale JPEG",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=22.0.0" },
+  "dependencies": {
+    "express": "^4.22.3",
+    "ipaddr.js": "^2.5.0",
+    "jimp": "^2.3.0",
+    "image-size": "^2.0.2"
+  }
+}
