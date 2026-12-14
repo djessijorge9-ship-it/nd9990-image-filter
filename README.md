@@ -8,6 +8,8 @@ The service converts a public JPEG, PNG or BMP to a 256 by 256 greyscale JPEG at
 
 [Filter the sample kitten](http://udagram-filter-dev.eba-sn3yfgeb.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_tabby_and_white_kitten_n01.jpg)
 
+The sample link returns the filtered image directly in the browser. The [Elastic Beanstalk dashboard](deployment_screenshot/elastic-beanstalk.jpg) shows the environment, domain and running version `filter-56157b8-1214`. This release runs on Node.js 24 in `us-east-1`.
+
 ## Run locally
 
 Use Node.js 22 or later. From the project root, run `npm ci` and `npm run dev`. The server listens on `PORT`, defaulting to 8082.
@@ -35,6 +37,6 @@ The handler checks the downloaded bytes because a filename alone cannot establis
 
 ## AWS Elastic Beanstalk
 
-The Node.js platform starts the service with `npm start`. Keep `package.json`, `package-lock.json` and `server.js` at the application root. Run `eb init` from this directory, choose Node.js 22 or later, then use `eb create udagram-filter-dev --single` and `eb deploy udagram-filter-dev`. The application uses the port assigned by the platform.
+The Node.js platform starts the service with `npm start`. Keep `package.json`, `package-lock.json` and `server.js` at the application root. Run `eb init` from this directory and select the Node.js 24 platform in `us-east-1`. For a first deployment, use `eb create udagram-filter-dev --single`. For subsequent releases, use `eb deploy udagram-filter-dev`. The application listens on the port assigned by the platform.
 
 Starter project: [Udacity Full Stack Apps on AWS](https://github.com/udacity/cd12099-Full-Stack-Apps-AWS/tree/main/project%20starter%20code). The Express routes and image utility live under `src/`. The root entry point starts the listener.
